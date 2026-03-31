@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suvai Cafe</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+  <h2 class="logo">Suvai Cafe</h2>
+
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#contact">Visit</a></li>
+  </ul>
+</nav>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+      <h1>Suvai Cafe</h1>
+      <p>Fresh Coffee. Tasty Bites. Cozy Vibes.</p>
+      <a href="#" class="cta-btn">Visit Us Today</a>
+    </div>
+  </section>
+
+
+  <!-- ABOUT -->
+<section class="about">
+  <div class="about-container">
+    <div class="about-text">
+      <h2>About Suvai Cafe</h2>
+      <p>
+        Suvai Cafe is a cozy spot in Vellore where friends and families come together
+        to enjoy fresh coffee, tasty snacks, and a relaxed atmosphere. Whether you're
+        here for a quick bite or a long chat, we serve flavors you'll love.
+      </p>
+    </div>
+
+    <div class="about-image">
+      <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24" alt="Cafe Interior">
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="menu">
+  <h2>Customers Favorites</h2>
+
+  <div class="menu-container">
+    <div class="menu-card">
+      <h3>Filter Coffee</h3>
+      <p>Freshly brewed traditional coffee with rich flavor.</p>
+    </div>
+
+    <div class="menu-card">
+      <h3>Sandwiches</h3>
+      <p>Hot and crispy sandwiches made to perfection.</p>
+    </div>
+
+    <div class="menu-card">
+      <h3>Pizza</h3>
+      <p>Cheesy and delicious pizzas with fresh toppings.</p>
+    </div>
+
+    <div class="menu-card">
+      <h3>Shakes & Juices</h3>
+      <p>Refreshing drinks to complement your meal.</p>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="gallery">
+  <h2>Our Cafe Moments</h2>
+
+  <div class="gallery-container">
+    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="Coffee">
+    <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814" alt="Cafe">
+    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085" alt="Food">
+    <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb" alt="Interior">
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews">
+  <h2>What Our Customers Say</h2>
+
+  <div class="reviews-container">
+    <div class="review-card">
+        <p>⭐⭐⭐⭐⭐</p>
+      <p>"Great coffee and cozy place to hang out!"</p>
+      <h4>- Rahul</h4>
+    </div>
+
+    <div class="review-card">
+        <p>⭐⭐⭐⭐⭐</p>
+      <p>"Loved the sandwiches and quick service."</p>
+      <h4>- Priya</h4>
+    </div>
+
+    <div class="review-card">
+        <p>⭐⭐⭐⭐⭐</p>
+      <p>"Affordable and perfect spot for friends."</p>
+      <h4>- Arjun</h4>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="location">
+  <h2>Visit Us</h2>
+  <p>No. 10 & 11, Arni Road, Kamaraj Nagar, Thuthipattu, Vellore</p>
+  <p>Open Daily: 9:00 AM – 10:00 PM</p>
+</section>
+
+<!-- FINAL CTA -->
+<section id="contact" class="final-cta">
+  <h2>Come Experience Suvai Cafe</h2>
+  <p>Great coffee, delicious food, and a cozy atmosphere await you.</p>
+ <a href="https://maps.app.goo.gl/Y6isGizz7he7bG1d9" class="cta-btn">Get Directions</a>
+</section>
+
+<a href="#" class="whatsapp">💬</a>
+
+<script>
+  window.addEventListener("scroll", function() {
+    const navbar = document.querySelector(".navbar");
+    if (!navbar) return;
+
+    if (window.scrollY > 50) {
+      navbar.classList.add("scrolled");
+    } else {
+      navbar.classList.remove("scrolled");
+    }
+  });
+</script>
+</body>
+</html>
